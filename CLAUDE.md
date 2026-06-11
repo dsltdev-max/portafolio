@@ -23,7 +23,7 @@ This is a personal portfolio SPA for a senior fintech engineer, built with React
 App.tsx
  ├── LoadingScreen       (2s splash, AnimatePresence)
  ├── CursorGlow          (mouse-tracked radial glow overlay)
- ├── TerminalEasterEgg   (Konami-code activated terminal UI)
+ ├── TerminalEasterEgg   (⌘⇧K / Ctrl+Shift+K activated terminal UI)
  ├── Navbar              (sticky top nav with smooth-scroll links)
  ├── <main>
  │    ├── Hero           (3D scene + animated title + CTA buttons)
@@ -35,6 +35,11 @@ App.tsx
 ```
 
 All five sections are lazy-loaded via `React.lazy`. The nav anchors (`#hero`, `#about`, `#architecture`, `#projects`, `#contact`) correspond directly to the `id` on each section element.
+
+### Easter eggs
+
+- `TerminalEasterEgg` (`src/components/ui/TerminalEasterEgg.tsx`) is a fake CLI toggled with **⌘⇧K / Ctrl+Shift+K**. Commands and their canned output live in the `COMMANDS` map at the top of the file — add new commands there.
+- `useConsoleEasterEgg` (`src/hooks/useConsoleEasterEgg.ts`) prints styled ASCII art and a hint about the terminal to the browser devtools console on mount.
 
 ### Data layer
 
